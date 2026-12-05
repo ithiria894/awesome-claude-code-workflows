@@ -84,7 +84,6 @@ Workflows that enforce test-driven development and automated code quality checks
 - [Superpowers code review loop](https://github.com/obra/superpowers) - Two-skill combo: `/requesting-code-review` prepares the request, `/receiving-code-review` processes feedback. Uses a dedicated code-reviewer agent.
 - [claude-pipeline](https://github.com/aaddrick/claude-pipeline) - Portable multi-agent pipeline with skills, agents, hooks, orchestration scripts, and quality gates. 97 stars.
 - [glebis/claude-skills TDD](https://github.com/glebis/claude-skills) - Multi-agent TDD orchestration with architecturally enforced context isolation via Claude Code's Task tool. Interactive mode pauses at each RED checkpoint; autonomous mode runs all slices end-to-end.
-- [Tivrin career & ATS research](https://github.com/Tivrin/tivrin-claude-cursor-skills) - Claude Code skill (`SKILL.md`) and zero-auth Streamable HTTP MCP workflow for live direct-employer job discovery, employer-stated salary benchmarks, and ATS resume-vs-JD audits.
 
 ## Git and PR Automation
 
@@ -118,6 +117,7 @@ Workflows for market research, codebase exploration, and knowledge gathering.
 - [Autoresearch autonomous loop](https://github.com/karpathy/autoresearch) - Karpathy's autonomous AI research agent: modify code → train for 5 min → evaluate → keep/discard → repeat. Only 10 files — intentionally minimal. program.md is 114 lines of substantive instructions. Codex-verified.
 - [Everything Claude Code continuous learning](https://github.com/affaan-m/everything-claude-code) - Auto-extracts patterns from coding sessions into reusable skills. The agent learns from its own work.
 - [glebis/claude-skills deep-research](https://github.com/glebis/claude-skills) - Multi-tool research orchestration combining OpenAI, Firecrawl, and web scraping with structured output. Includes insight-extractor that parses Claude Code's `/insights` into actionable markdown files.
+- [Tivrin career & ATS research](https://github.com/Tivrin/tivrin-claude-cursor-skills) - Claude Code skill (`SKILL.md`) and zero-auth Streamable HTTP MCP workflow for live direct-employer job discovery, employer-stated salary benchmarks, and ATS resume-vs-JD audits.
 
 ## Browser and Testing
 
