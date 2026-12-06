@@ -133,6 +133,7 @@ Workflows for content creation, social media posting, and distribution.
 - [Agency Agents marketing suite](https://github.com/msitarzewski/agency-agents) - 156 agent persona files across 13 categories including marketing, engineering, design, sales, and more. Install script converts to Claude Code, Cursor, or Copilot format. By Michael Sitarzewski. Codex-verified counts. 15K stars.
 - [OPC Skills solopreneur marketing](https://github.com/ReScienceLab/opc-skills) - 10 standalone skills for solopreneurs: SEO/GEO optimization, Reddit research, Product Hunt search, domain hunting, logo creation, banner creation. 612 stars.
 - [Everything Claude Code content engine](https://github.com/affaan-m/everything-claude-code) - Skills for article writing, market research, and investor materials.
+- [Kling AI creative studio workflow](https://github.com/klingai-tech/claude-plugin) - Combines 4 specialized Claude Code skills (prompt planning, image generation, multi-shot video storyboarding, Omni-Ref subject consistency) with an OAuth 2.1 Streamable HTTP MCP server (`https://kling.ai/mcp/plugin`) and pre-spend confirmation gates to turn creative briefs into rendered video and image assets.
 
 ## Business Operating Systems
 
