@@ -141,6 +141,7 @@ Complete systems that use Claude Code as the operating layer for running a busin
 - [Founder OS](https://github.com/cloudrepo-io/founder-os) - Queue-based markdown OS: autonomous task processing, research pipelines, institutional memory, context budgeting, goal-backward verification. Everything is markdown files — zero infrastructure.
 - [BOS-AI](https://github.com/TheWayWithin/BOS-AI) - Business Operating System with 42 agents, 17 commands, 183 missions across business domains, 3 CLAUDE.md files, and the Business Chassis formula. By Jamie (TheWayWithin). Codex-verified counts.
 - [ABF (Agentic Business Framework)](https://github.com/alexclowe/abf) - Full TypeScript runtime for agent-as-employee companies. Seed-to-company pipeline: upload business plan → LLM generates agent team + workflows. YAML workflow definitions, approval queues, behavioral bounds.
+- [IMBA Wallet Agent Commerce Stack](https://github.com/IMBAwallet/agent-mcp) - Prepaid agent purchasing workflow combining a Claude Code plugin, the `imba-agent` skill, and dual Streamable HTTP MCP servers (keyless Docs + Ed25519 Spend) so agents can discover catalog prices and issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and digital gift cards with zero crypto-withdrawal endpoints.
 
 ## Autonomous Loops
 
