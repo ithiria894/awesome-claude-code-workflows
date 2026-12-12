@@ -165,6 +165,7 @@ Workflows for tracking Claude Code activity and visualizing progress.
 - [claude-hud](https://github.com/jarrodwatts/claude-hud) - Plugin that shows real-time context usage, active tools, running agents, and todo progress as a dashboard overlay. 11,537 stars.
 - [cc-context-stats](https://github.com/luongnv89/cc-context-stats) - Real-time Model Intelligence (MI) score in your status bar — calibrated from Anthropic's MRCR benchmark per model (Opus/Sonnet/Haiku). Live ASCII dashboard tracks context growth, MI degradation, and token I/O. Five color-coded zones tell you when to plan, when to code-only, and when to start fresh. Python, Node.js, and Bash implementations.
 - [ccproxy](https://github.com/starbaser/ccproxy) - Proxy that hooks into Claude Code requests for intelligent model routing, request/response modification, and LangFuse tracking. 189 stars.
+- [Work Address Claude Code project reporting](https://github.com/work-address/dashboard/blob/c68477738612b2b73681e0429a2e72ee835886a7/packages/agent-tracker/CLAUDE-PROJECT-REPORTING.md) - Combines `CLAUDE.md` verification instructions and lifecycle hooks to record headless turns by client project and review agent runtime separately from contributor hours.
 
 ## Comprehensive Frameworks
 
