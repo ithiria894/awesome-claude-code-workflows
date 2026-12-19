@@ -74,6 +74,8 @@ Workflows for managing Claude Code's context window, memory persistence, and ses
 - [cartographer](https://github.com/kingbootoshi/cartographer) - Plugin that maps and documents codebases of any size using parallel AI subagents. 522 stars.
 - [vinicius91carvalho/.claude](https://github.com/vinicius91carvalho/.claude) - Portable workflow system with hooks, agents, skills, and enforcement. Drop-in `.claude/` directory that brings structured context management to any project.
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0), self-hosted context plane for coding agents with a native Claude Code plugin and MCP server. Links persistent memories directly to indexed code symbols so lessons follow refactors and get flagged automatically when code changes, alongside document search, decision records, and run history.
+
 ## TDD and Code Quality
 
 Workflows that enforce test-driven development and automated code quality checks.
