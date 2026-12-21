@@ -134,6 +134,8 @@ Workflows for content creation, social media posting, and distribution.
 - [OPC Skills solopreneur marketing](https://github.com/ReScienceLab/opc-skills) - 10 standalone skills for solopreneurs: SEO/GEO optimization, Reddit research, Product Hunt search, domain hunting, logo creation, banner creation. 612 stars.
 - [Everything Claude Code content engine](https://github.com/affaan-m/everything-claude-code) - Skills for article writing, market research, and investor materials.
 
+- [supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for Claude Code, Codex, and Cursor: 4 zero-key local checks (16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, SSR meta/JSON-LD/HTML structure) + 6 optional SupaSEO cloud GEO tools.
+
 ## Business Operating Systems
 
 Complete systems that use Claude Code as the operating layer for running a business.
