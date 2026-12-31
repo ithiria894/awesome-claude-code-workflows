@@ -141,6 +141,7 @@ Complete systems that use Claude Code as the operating layer for running a busin
 - [Founder OS](https://github.com/cloudrepo-io/founder-os) - Queue-based markdown OS: autonomous task processing, research pipelines, institutional memory, context budgeting, goal-backward verification. Everything is markdown files — zero infrastructure.
 - [BOS-AI](https://github.com/TheWayWithin/BOS-AI) - Business Operating System with 42 agents, 17 commands, 183 missions across business domains, 3 CLAUDE.md files, and the Business Chassis formula. By Jamie (TheWayWithin). Codex-verified counts.
 - [ABF (Agentic Business Framework)](https://github.com/alexclowe/abf) - Full TypeScript runtime for agent-as-employee companies. Seed-to-company pipeline: upload business plan → LLM generates agent team + workflows. YAML workflow definitions, approval queues, behavioral bounds.
+- [WareRushAI Commerce OS](https://warerushai.com/solutions/b2b-wholesale-marketplace) - Multichannel European commerce & B2B wholesale workflow pairing Claude Code with the official `com.warerushai/warerushai` MCP server for <200ms WMS stock audits, 60+ EU courier dispatch, 30+ webshops & 165 Mirakl sync, and 0% GMV commission wholesale orders.
 
 ## Autonomous Loops
 
